@@ -1,4 +1,6 @@
-![Let's Do: Legacy](https://lets-do.ch/assets/mod-logos/legacy.webp)
+<p align="center">
+  <img src="https://lets-do.ch/assets/mod-logos/legacy.webp?v=3" width="500" alt="Let's Do: Legacy">
+</p>
 
 <br>
 
@@ -83,7 +85,7 @@ Be the first. Be remembered.
 <br>
 
 <a href="https://lets-do.ch/mods/">
-  <img src="https://github.com/Let-s-Do-Collection/Let-s-Do-Collection/raw/main/LOGO.png?raw=true" width="350" alt="The Let's Do Collection">
+  <img src="https://lets-do.ch/assets/mod-logos/the_lets_do_collection.webp" width="350" alt="The Let's Do Collection">
 </a>
 
 <br>
@@ -102,6 +104,6 @@ Be the first. Be remembered.
 
 <p align="center">
   <a href="https://github.com/Let-s-Do-Collection/Let-s-Do-Collection">GitHub</a> •
-  <a href="https://discord.gg/Jb2bgpYr">Discord</a> •
+  <a href="https://discord.gg/xa8DCaYFyq">Discord</a> •
   <a href="https://www.patreon.com/c/u78595058">Patreon</a>
 </p>

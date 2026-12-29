@@ -1,3 +1,13 @@
+[1.0.4]
+
+**Changed**
+* Foundation is no longer bundled inside the mod. It is now a separate required download, Modrinth and CurseForge install it automatically
+
+**Fixed**
+* Legacy no longer knocks out dedicated Fabric servers before they even start. Sorry about that!
+
+***
+
 [1.0.3]
 
 **Changed**

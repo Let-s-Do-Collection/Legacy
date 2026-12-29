@@ -64,6 +64,7 @@ allprojects {
 tasks.register("publishModrinthAll") {
     group = "publishing"
     dependsOn(":fabric:modrinth", ":neoforge:modrinth")
+    dependsOn ":fabric:modrinthSyncBody"
 }
 
 tasks.register("publishCurseForgeAll") {

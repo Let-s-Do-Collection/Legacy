@@ -1,6 +1,8 @@
 package net.satisfy.legacy.network;
 
 import dev.architectury.networking.NetworkManager;
+import dev.architectury.platform.Platform;
+import dev.architectury.utils.Env;
 import io.netty.buffer.Unpooled;
 import net.minecraft.client.Minecraft;
 import net.minecraft.network.RegistryFriendlyByteBuf;
@@ -69,6 +71,21 @@ public final class LegacyNetworking {
             });
         });
 
+        if (Platform.getEnvironment() == Env.CLIENT) {
+            registerClientReceivers();
+        } else {
+            NetworkManager.registerS2CPayloadType(REGISTRY_SYNC);
+            NetworkManager.registerS2CPayloadType(SELF_SYNC);
+            NetworkManager.registerS2CPayloadType(ACTIVE_BROADCAST);
+            NetworkManager.registerS2CPayloadType(UNLOCK_TOAST);
+            NetworkManager.registerS2CPayloadType(PROGRESS_SYNC);
+            NetworkManager.registerS2CPayloadType(MILESTONE_SYNC);
+            NetworkManager.registerS2CPayloadType(MILESTONE_TOAST);
+            NetworkManager.registerS2CPayloadType(JOURNEY_SYNC);
+        }
+    }
+
+    private static void registerClientReceivers() {
         NetworkManager.registerReceiver(NetworkManager.s2c(), REGISTRY_SYNC, (buffer, context) -> {
             int count = buffer.readVarInt();
             List<Title> titles = new ArrayList<>(count);
